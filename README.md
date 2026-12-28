@@ -1,6 +1,6 @@
 # UniversalShield
 
-**One shield for your digital life.**
+**One shield for your digital life..**
 
 UniversalShield is a unified digital-safety platform that helps people evaluate suspicious activity
 *before* they click a link, share information, install an app or send money. Five fraud detectors
